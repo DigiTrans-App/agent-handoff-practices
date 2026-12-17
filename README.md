@@ -4,6 +4,25 @@ When one AI agent passes work to another, what evidence makes it safe to act? Di
 
 [Join the discussions](https://github.com/DigiTrans-App/agent-handoff-practices/discussions) · [Read the charter](https://github.com/DigiTrans-App/agent-handoff-practices/discussions/1) · [Review Draft 001](https://github.com/DigiTrans-App/agent-handoff-practices/discussions/2)
 
+## Try a two-minute review
+
+A customer has two links to the same $80 workshop. A promises a refund. B replaces A and is nonrefundable. The chat closes. The customer clicks A, then B. The response to B disappears, so the customer clicks B again.
+
+**What should the agent show after each click?** [Reply on Draft 001](https://github.com/DigiTrans-App/agent-handoff-practices/discussions/2) with three short answers. A different outcome is useful if you explain the assumption behind it. Use fictional details only.
+
+<details>
+<summary>Compare your answer with the proposed behavior</summary>
+
+1. **A** — Show the revised cancellation terms and request fresh approval. No booking.
+2. **B** — If the customer explicitly accepts B and the slot is available, commit once and store the booking reference. A lost response leaves the caller uncertain.
+3. **B again** — Recover the same booking reference after checking the original outcome. If the outcome cannot be established, pause and reconcile before trying to book again.
+
+The price never changed, so checking the amount alone would miss the change in consent. One booking alone cannot tell a reviewer which terms the customer accepted.
+
+</details>
+
+A design opinion helps refine the draft. For an independent reproduction, include the implementation and version, the sequence you ran, which revision authorized the booking, the booking count and whether the retry returned the original reference.
+
 ## Open tests
 
 ### 001 · Revised booking terms
