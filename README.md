@@ -56,4 +56,6 @@ DigiTrans LLC moderates the group. The [review process](https://github.com/DigiT
 
 ## Related research
 
+[Can a caller recover a receipt without repeating the action?](examples/receipt-replay-research-note.md) · DigiTrans Research, 17 December 2026. Offline replay results and ASIN-HHC’s independent report.
+
 DigiTrans LLC (2026). [What a late acknowledgment proves](https://doi.org/10.5281/zenodo.25340270). DigiTrans Research, DTR-001, version 1.0. The report remains all rights reserved.
