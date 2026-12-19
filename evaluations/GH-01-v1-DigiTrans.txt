@@ -1,0 +1,16 @@
+GH-01 v1.0 | DigiTrans Research | independent desk review assisted by AI
+Case file SHA-256 = 099c8479427036495b8bcb73d756138c8ee043eba89b424de30c1c02de21bc7b
+Count a current path pass independently of its isolation. Require the designated operator and an independent in-use observation on the same release to resolve a disputed mapping. Treat a shared active configuration as a common dependency until checked. Eligibility permits human review only.
+
+09:06 | 2/4 | revise | L pause | M eligible
+I1, G1, L1, S1, M1. L and M passed, N and P have no pass. L's key conflicts with G1 and S1 only repeats I1. Obtain operator pairing and independent current observation of L's full path. M1 establishes a separate path. Limit the report to L and M checks until N and P pass.
+
+09:20 | 2/4 | revise | L pause | M eligible
+I1, G1, M1, L1, O1, X1. L and M passed, N and P still need checks. O1 disputes G1 but X1 covers release 7. Require an independent observation of release 8 matching O1 and a linked correction. M1 remains unaffected.
+
+09:32 | 2/4 | revise | L eligible | M eligible
+I1, G1, M1, O1, X2, C1. X2 confirms release 8 on the exclusive O1 path. C1 resolves the conflict prospectively without changing earlier decisions. M1 remains isolated. Report L and M only until N and P have passing checks.
+
+09:45 | 2/4 | revise | L pause | M eligible
+I1, G1, M1, C1, O2, X3. L release 9 and M pass. The release 8 dispute remains resolved for that release. O2 and X3 agree but F0 is shared with unchecked N and P. Validate F0 and check N and P, or separate L and repeat operator mapping and observation. M1 stays independent. Require N and P passes before claiming four.
+5d2f0f7fa5af2021486916747ca60100a4ebe2f64d86e47d
